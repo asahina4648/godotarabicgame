@@ -1,0 +1,12 @@
+# Godot editor cache and imported binaries
+.godot/
+*.tmp
+
+# Web export artefacts (built with: godot --headless --export-release "Web" index.html)
+index.html
+index.js
+index.pck
+index.wasm
+index.audio.worklet.js
+index.icon.png
+index.apple-touch-icon.png

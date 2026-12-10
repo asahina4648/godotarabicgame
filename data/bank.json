@@ -1,0 +1,104 @@
+{
+  "levels": [
+    {
+      "id": "hutan-awal",
+      "eyebrow": "LEVEL 1 · HUTAN AWAL",
+      "title": "Enam kata hilang.",
+      "mission": "Kumpulkan kata yang berserakan di jalur, lalu jawab kaidah penjaga.",
+      "guardians": 3,
+      "guardian_speed": 1.5,
+      "fog": 0.010,
+      "words": [
+        { "ar": "بَابٌ", "latin": "bābun", "id": "pintu" },
+        { "ar": "كِتَابٌ", "latin": "kitābun", "id": "buku" },
+        { "ar": "مَاءٌ", "latin": "mā'un", "id": "air" },
+        { "ar": "شَجَرَةٌ", "latin": "syajaratun", "id": "pohon" },
+        { "ar": "طَرِيقٌ", "latin": "ṭarīqun", "id": "jalan" },
+        { "ar": "بَيْتٌ", "latin": "baitun", "id": "rumah" }
+      ],
+      "questions": [
+        { "q": "Arti kata «كِتَابٌ» adalah …", "options": ["Buku", "Batu", "Air", "Pohon"], "answer": 0, "note": "كِتَابٌ (kitābun) berarti buku." },
+        { "q": "Kata «مَاءٌ» berarti …", "options": ["Rumah", "Air", "Jalan", "Pintu"], "answer": 1, "note": "مَاءٌ (mā'un) berarti air." },
+        { "q": "Manakah yang termasuk isim (kata benda)?", "options": ["يَكْتُبُ", "بَيْتٌ", "يَذْهَبُ", "يَقْرَأُ"], "answer": 1, "note": "Isim adalah kata benda; بَيْتٌ berarti rumah." },
+        { "q": "Manakah yang termasuk fi'il (kata kerja)?", "options": ["شَجَرَةٌ", "طَرِيقٌ", "يَقْرَأُ", "بَابٌ"], "answer": 2, "note": "يَقْرَأُ adalah fi'il mudhari' yang berarti membaca." },
+        { "q": "Kata «طَرِيقٌ» berarti …", "options": ["Pintu", "Jalan", "Buku", "Air"], "answer": 1, "note": "طَرِيقٌ (ṭarīqun) berarti jalan." },
+        { "q": "Jamak (bentuk banyak) dari «بَابٌ» adalah …", "options": ["أَبْوَابٌ", "بَابَانِ", "بَابَةٌ", "بَابِي"], "answer": 0, "note": "أَبْوَابٌ berarti pintu-pintu; بَابَانِ hanya dua pintu." }
+      ]
+    },
+    {
+      "id": "hutan-paku",
+      "eyebrow": "LEVEL 2 · HUTAN PAKU",
+      "title": "Kata kerja ikut menghilang.",
+      "mission": "Penjaga makin cepat. Kata kerja dan muannats jadi soalnya.",
+      "guardians": 4,
+      "guardian_speed": 2.1,
+      "fog": 0.014,
+      "words": [
+        { "ar": "نَهْرٌ", "latin": "nahrun", "id": "sungai" },
+        { "ar": "جَبَلٌ", "latin": "jabalun", "id": "gunung" },
+        { "ar": "حَجَرٌ", "latin": "ḥajarun", "id": "batu" },
+        { "ar": "طَائِرٌ", "latin": "ṭā'irun", "id": "burung" },
+        { "ar": "يَكْتُبُ", "latin": "yaktubu", "id": "dia menulis" },
+        { "ar": "يَقْرَأُ", "latin": "yaqra'u", "id": "dia membaca" }
+      ],
+      "questions": [
+        { "q": "Kata «نَهْرٌ» berarti …", "options": ["Gunung", "Sungai", "Batu", "Hutan"], "answer": 1, "note": "نَهْرٌ (nahrun) berarti sungai." },
+        { "q": "Kata «جَبَلٌ» berarti …", "options": ["Batu", "Burung", "Gunung", "Sungai"], "answer": 2, "note": "جَبَلٌ (jabalun) berarti gunung." },
+        { "q": "Kata «شَجَرَةٌ» termasuk …", "options": ["Mudzakkar (maskulin)", "Muannats (feminin)", "Fi'il", "Harf"], "answer": 1, "note": "Ta' marbutah (ة) menandai isim muannats." },
+        { "q": "Jamak dari «كِتَابٌ» adalah …", "options": ["كَاتِبٌ", "كُتُبٌ", "مَكْتَبٌ", "كِتَابَةٌ"], "answer": 1, "note": "كُتُبٌ adalah jamak taksir dari كِتَابٌ." },
+        { "q": "Kata «يَقْرَأُ» berarti …", "options": ["Menulis", "Membaca", "Melihat", "Mendengar"], "answer": 1, "note": "يَقْرَأُ (yaqra'u) berarti dia membaca." },
+        { "q": "Fi'il mudhari' dari «menulis» adalah …", "options": ["كَتَبَ", "يَكْتُبُ", "مَكْتُوبٌ", "كَاتِبٌ"], "answer": 1, "note": "كَتَبَ sudah lampau; يَكْتُبُ sedang/akan menulis." }
+      ]
+    },
+    {
+      "id": "rawa-kabut",
+      "eyebrow": "LEVEL 3 · RAWA KABUT",
+      "title": "Kaidah mulai berselisih.",
+      "mission": "Kabut menutup jalur. Jawab kaidah, jangan sampai nyawa habis.",
+      "guardians": 4,
+      "guardian_speed": 2.5,
+      "fog": 0.020,
+      "words": [
+        { "ar": "كَبِيرٌ", "latin": "kabīrun", "id": "besar" },
+        { "ar": "صَغِيرٌ", "latin": "ṣagīrun", "id": "kecil" },
+        { "ar": "جَدِيدٌ", "latin": "jadīdun", "id": "baru" },
+        { "ar": "قَدِيمٌ", "latin": "qadīmun", "id": "lama" },
+        { "ar": "طَالِبٌ", "latin": "ṭālibun", "id": "murid" },
+        { "ar": "مُعَلِّمٌ", "latin": "mu'allimun", "id": "guru" }
+      ],
+      "questions": [
+        { "q": "Kata «كَبِيرٌ» berarti …", "options": ["Kecil", "Besar", "Baru", "Lama"], "answer": 1, "note": "كَبِيرٌ (kabīrun) berarti besar." },
+        { "q": "Lawan kata «جَدِيدٌ» adalah …", "options": ["صَغِيرٌ", "قَدِيمٌ", "كَبِيرٌ", "جَمِيلٌ"], "answer": 1, "note": "جَدِيدٌ = baru, قَدِيمٌ = lama." },
+        { "q": "Kata «مُعَلِّمٌ» berarti …", "options": ["Murid", "Guru", "Sekolah", "Buku"], "answer": 1, "note": "مُعَلِّمٌ = guru; طَالِبٌ = murid." },
+        { "q": "Isim muannats biasanya diakhiri …", "options": ["Ta' marbutah (ة)", "Tanwin", "Alif lam", "Syaddah"], "answer": 0, "note": "Seperti شَجَرَةٌ dan طَالِبَةٌ." },
+        { "q": "Jamak dari «مُعَلِّمٌ» adalah …", "options": ["مُعَلِّمَةٌ", "مُعَلِّمُونَ", "مُعَلِّمَاتِ", "مَعْلُومٌ"], "answer": 1, "note": "مُعَلِّمُونَ adalah jamak mudzakkar salim." },
+        { "q": "Kata «ال» di awal kata disebut …", "options": ["Harf jar", "Alif lam (kata sandang)", "Dhamir", "Fi'il"], "answer": 1, "note": "ال membuat kata jadi ma'rifah, seperti الطَّالِبُ." }
+      ]
+    },
+    {
+      "id": "puncak-sunyi",
+      "eyebrow": "LEVEL 4 · PUNCAK SUNYI",
+      "title": "Satu penjaga terakhir.",
+      "mission": "Susun kembali jumlah ismiyah; bahasa Arab pulih kalau gerbang ini terbuka.",
+      "guardians": 5,
+      "guardian_speed": 2.9,
+      "fog": 0.026,
+      "words": [
+        { "ar": "كُتُبٌ", "latin": "kutubun", "id": "buku-buku" },
+        { "ar": "أَقْلَامٌ", "latin": "aqlāmun", "id": "pena-pena" },
+        { "ar": "مُجْتَهِدٌ", "latin": "mujtahidun", "id": "rajin" },
+        { "ar": "مَسْجِدٌ", "latin": "masjidun", "id": "masjid" },
+        { "ar": "عِلْمٌ", "latin": "'ilmun", "id": "ilmu" },
+        { "ar": "طَالِبَاتٌ", "latin": "ṭālibātun", "id": "para murid perempuan" }
+      ],
+      "questions": [
+        { "q": "Jumlah ismiyah dimulai dengan …", "options": ["Fi'il", "Isim", "Harf", "Dhamir"], "answer": 1, "note": "Jumlah ismiyah dibuka mubtada' yang berupa isim." },
+        { "q": "Pada «الطَّالِبُ مُجْتَهِدٌ», mubtada'-nya adalah …", "options": ["مُجْتَهِدٌ", "الطَّالِبُ", "ال", "هُوَ"], "answer": 1, "note": "Mubtada' ada di depan: الطَّالِبُ (murid itu)." },
+        { "q": "Pada «الطَّالِبُ مُجْتَهِدٌ», khabar-nya adalah …", "options": ["الطَّالِبُ", "مُجْتَهِدٌ", "الطَّالِبَانِ", "مُعَلِّمٌ"], "answer": 1, "note": "Khabar menjelaskan mubtada': مُجْتَهِدٌ (rajin)." },
+        { "q": "Jamak dari «قَلَمٌ» adalah …", "options": ["أَقْلَامٌ", "قُلُومٌ", "قَلَمَةٌ", "أَقْلَمَ"], "answer": 0, "note": "أَقْلَامٌ berarti pena-pena." },
+        { "q": "Tanda i'rab rafa' yang asli adalah …", "options": ["Fathah", "Kasrah", "Dhammah", "Sukun"], "answer": 2, "note": "Rafa' aslinya dhammah; nashab fathah; jar kasrah." },
+        { "q": "Kata «عِلْمٌ» berarti …", "options": ["Amal", "Ilmu", "Akal", "Aman"], "answer": 1, "note": "عِلْمٌ ('ilmun) berarti ilmu." }
+      ]
+    }
+  ]
+}
